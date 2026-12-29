@@ -1,0 +1,42 @@
+{
+  "mixed": {
+    "reference": "Customers can return unused items within 30 days of delivery.\nRefunds take 5 business days.\nA receipt is required for exchanges.\nGift cards are not refundable.",
+    "answer": "You can return unused items within 30 days of delivery. Refunds take 2 business days. Return shipping is free."
+  },
+  "supported": {
+    "reference": "Standard shipping is free. Orders ship within 2 business days.",
+    "answer": "Standard shipping is free and orders ship within 2 working days."
+  },
+  "unsupported": {
+    "reference": "Support is available by email on weekdays.",
+    "answer": "Live chat is available 24 hours a day. We offer phone support on weekends."
+  },
+  "contradiction": {
+    "reference": "Customers can return unused items within 30 days of delivery.\nRefunds take 5 business days.\nA receipt is required for exchanges.\nGift cards are not refundable.",
+    "answer": "Gift cards are refundable."
+  },
+  "omission": {
+    "reference": "Customers can return unused items within 30 days of delivery.\nRefunds take 5 business days.\nA receipt is required for exchanges.\nGift cards are not refundable.",
+    "answer": "Refunds take 5 business days.",
+    "required": [
+      "Refunds take 5 business days.",
+      "A receipt is required for exchanges."
+    ]
+  },
+  "unrelated": {
+    "reference": "Members earn points on purchases.",
+    "answer": "The forecast calls for rain tomorrow."
+  },
+  "paraphrase": {
+    "reference": "We’ll credit your card. Exchanges require a receipt. We offer free standard shipping.",
+    "answer": "You will get your money back. You need a receipt to exchange an item. Standard shipping is free."
+  },
+  "ranges": {
+    "reference": "Delivery takes 3–5 days.",
+    "answer": "Your order will arrive within five days. Delivery takes exactly 4 days. Delivery takes at least 6 days."
+  },
+  "limits": {
+    "reference": "Orders ship within 48 hours. Shipping costs less than $10. Returns are accepted within 30 days.",
+    "answer": "Orders are dispatched within two days. Shipping costs $10. Returns are accepted within 60 days."
+  }
+}

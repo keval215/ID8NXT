@@ -1,0 +1,142 @@
+[
+  {
+    "id": "locker",
+    "policy": "An access code is required to open a locker. Lockers cost £4 per day.",
+    "supported": "You need a code to open a locker.",
+    "contradicted": "Lockers cost £6 per day.",
+    "unsupported": "Locker rental includes insurance."
+  },
+  {
+    "id": "backups",
+    "policy": "Backups are retained for 14 days. Restoration is free for subscribers.",
+    "supported": "Backups are kept for two weeks.",
+    "contradicted": "Backups are retained for less than a week.",
+    "unsupported": "Restoration is free."
+  },
+  {
+    "id": "museum",
+    "policy": "School groups must book in advance. Photography is prohibited in the gallery.",
+    "supported": "Photography is not allowed in the gallery.",
+    "contradicted": "Photography is permitted in the gallery.",
+    "unsupported": "Every visitor must book in advance."
+  },
+  {
+    "id": "bike",
+    "policy": "A replacement key costs €12. Children under 14 must be accompanied by an adult.",
+    "supported": "A replacement key costs less than 15 euros.",
+    "contradicted": "A replacement key costs at least €16.",
+    "unsupported": "Replacement keys are delivered free of charge."
+  },
+  {
+    "id": "bags",
+    "policy": "The cabin bag allowance is 7 kg. One small handbag is also allowed.",
+    "supported": "The cabin bag allowance is seven kg.",
+    "contradicted": "The cabin bag allowance is 9 kg.",
+    "unsupported": "Two checked bags are included."
+  },
+  {
+    "id": "clinic",
+    "policy": "Video consultations are available on weekdays. A referral is not required.",
+    "supported": "You can have a video consultation Monday through Friday.",
+    "contradicted": "A referral is mandatory.",
+    "unsupported": "Video consultations are available on weekends."
+  },
+  {
+    "id": "activation",
+    "policy": "New accounts are activated within 36 hours. Activation does not require a phone number.",
+    "supported": "New accounts are activated within two days.",
+    "contradicted": "Activation requires a phone number.",
+    "unsupported": "New accounts are activated within 12 hours."
+  },
+  {
+    "id": "music",
+    "policy": "The family subscription includes six seats. Students get a discount with a valid student ID.",
+    "supported": "The family subscription comes with 6 seats.",
+    "contradicted": "The family subscription includes four seats.",
+    "unsupported": "Students get a discount."
+  },
+  {
+    "id": "course",
+    "policy": "Enrollment closes at 4 pm. Class recordings are available for 21 days.",
+    "supported": "Class recordings are available for three weeks.",
+    "contradicted": "Enrollment closes at 4 am.",
+    "unsupported": "Class recordings can be downloaded."
+  },
+  {
+    "id": "parking",
+    "policy": "Visitors can park without a permit on Sundays. Overnight parking is forbidden.",
+    "supported": "Overnight parking is not permitted.",
+    "contradicted": "Overnight parking is allowed.",
+    "unsupported": "Visitors can park without a permit every day."
+  },
+  {
+    "id": "ticket",
+    "policy": "Concert tickets are non-refundable. Customers can transfer tickets before the show.",
+    "supported": "Concert tickets are not refundable.",
+    "contradicted": "Concert tickets are refundable.",
+    "unsupported": "Customers can transfer tickets after the show."
+  },
+  {
+    "id": "transit",
+    "policy": "A transit pass costs $45 per month. Children travel free on Saturdays.",
+    "supported": "A transit pass costs 45 dollars per month.",
+    "contradicted": "A transit pass costs $40 per month.",
+    "unsupported": "Children travel free on Fridays."
+  },
+  {
+    "id": "storage",
+    "policy": "The Starter plan includes 40 GB of storage. Additional storage is billed monthly.",
+    "supported": "Starter comes with forty gigabytes of storage.",
+    "contradicted": "The Starter plan includes 50 GB of storage.",
+    "unsupported": "The Enterprise plan includes 40 GB of storage."
+  },
+  {
+    "id": "kitchen",
+    "policy": "Repairs take 4 to 8 business days. A technician will contact you by email.",
+    "supported": "Repairs take at most eight working days.",
+    "contradicted": "Repairs take exactly 9 business days.",
+    "unsupported": "Repairs take exactly 6 business days."
+  },
+  {
+    "id": "trainer",
+    "policy": "Classes last 50 minutes. Towels are provided free of charge.",
+    "supported": "Each class is 50 minutes long.",
+    "contradicted": "Classes last one hour.",
+    "unsupported": "The studio offers private lessons."
+  },
+  {
+    "id": "boarding",
+    "policy": "Boarding starts 45 minutes before departure. Pets cannot travel in the cabin.",
+    "supported": "Pets are not allowed in the cabin.",
+    "contradicted": "Pets can travel in the cabin.",
+    "unsupported": "Pets travel in the cargo hold at no charge."
+  },
+  {
+    "id": "gift",
+    "policy": "Gift wrapping is complimentary for VIP customers. We do not offer handwritten cards.",
+    "supported": "VIP customers get free gift wrapping.",
+    "contradicted": "We offer handwritten cards.",
+    "unsupported": "Gift wrapping is complimentary for all customers."
+  },
+  {
+    "id": "safety",
+    "policy": "Our team responds within 8 hours. The emergency line is closed on weekends.",
+    "supported": "Our team responds within 12 hours.",
+    "contradicted": "The emergency line is open on weekends.",
+    "unsupported": "Our team responds within 2 hours."
+  },
+  {
+    "id": "banking",
+    "policy": "Domestic transfers are free. International transfers cost $18.",
+    "supported": "International transfers cost under $20.",
+    "contradicted": "International transfers cost exactly $12.",
+    "unsupported": "International transfers arrive the next day."
+  },
+  {
+    "id": "equipment",
+    "policy": "Batteries are sold separately. The charger is included in the box.",
+    "supported": "A charger comes in the box.",
+    "contradicted": "The charger is not included in the box.",
+    "unsupported": "The charger supports fast charging."
+  }
+]

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Groundcheck · Policy review</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="help-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 5 2.25c-1.5 1.2-2 1.35-2 2.75m0 3v.1"/></symbol>
+    <symbol id="copy-icon" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></symbol>
+    <symbol id="upload-icon" viewBox="0 0 24 24"><path d="M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4M12 4v11M7 9l5-5 5 5"/></symbol>
+    <symbol id="down-icon" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="locate-icon" viewBox="0 0 24 24"><path d="M19 5 5 19M5 8v11h11"/></symbol>
+    <symbol id="supported-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 2.5 2.5L16 9"/></symbol>
+    <symbol id="contradicted-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6m0-6-6 6"/></symbol>
+    <symbol id="unsupported-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5m0 3v.1"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap row">
+      <div class="brand"><svg class="logo" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="currentColor"/>
+          <path d="M9 12h11M9 18h7M9 24h4M18 22l3 3 7-9" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>Groundcheck</div>
+      <div class="tools">
+        <span id="mode" hidden></span>
+        <button type="button" id="help"><svg aria-hidden="true"><use href="#help-icon"/></svg>How it works</button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro row">
+      <div>
+        <h1>Check a support answer</h1>
+        <p>See which claims your policy supports and where the answer goes beyond it</p>
+      </div>
+      <label class="picker">Example
+        <span class="select-wrap">
+          <select id="example" disabled>
+            <option value="mixed">Mixed answer</option>
+          <option value="ranges">Numeric ranges</option>
+          <option value="paraphrase">Paraphrases</option>
+          <option value="limits">Units and limits</option>
+          <option value="supported">Supported</option>
+          <option value="unsupported">Unsupported</option>
+          <option value="contradiction">Contradiction</option>
+          <option value="omission">Missing fact</option>
+          <option value="unrelated">Off topic</option>
+          <option value="custom" disabled>Your draft</option>
+          </select>
+          <svg aria-hidden="true"><use href="#down-icon"/></svg>
+        </span>
+      </label>
+    </div>
+    <nav class="switcher" aria-label="Workspace">
+      <button id="show-editor" aria-controls="editor" aria-pressed="true">Inputs</button>
+      <button id="show-review" aria-controls="review" aria-pressed="false">Claim review <span id="total"></span></button>
+    </nav>
+    <div class="workspace" data-view="editor">
+      <form id="editor" class="panel">
+        <div class="field">
+          <div class="row">
+            <label for="reference">Reference policy</label>
+            <button type="button" id="upload"><svg aria-hidden="true"><use href="#upload-icon"/></svg>Open .txt</button>
+            <input type="file" id="file" accept=".txt,text/plain" hidden>
+          </div>
+          <textarea id="reference" rows="5" placeholder="Paste the policy here" required></textarea>
+          <p role="alert" id="file-error"></p>
+        </div>
+        <div class="field">
+          <div class="row">
+            <label for="answer">AI answer</label>
+            <span id="words"></span>
+          </div>
+          <textarea id="answer" rows="4" placeholder="Paste the reply you want to check" required></textarea>
+        </div>
+        <details id="requirements">
+          <summary><svg aria-hidden="true"><use href="#down-icon"/></svg>Required facts <span id="fact-count">Optional</span></summary>
+          <label for="facts">Add one policy statement per line to check for omissions</label>
+          <textarea id="facts" rows="3" placeholder="A receipt is required for exchanges."></textarea>
+        </details>
+        <div class="actions row">
+          <button type="button" id="clear">Clear all</button>
+          <button type="submit" class="primary" id="submit" aria-keyshortcuts="Control+Enter Meta+Enter">
+            <span id="submit-label">Check answer</span><kbd id="shortcut">Ctrl ↵</kbd>
+          </button>
+        </div>
+      </form>
+      <section class="panel review" id="review" aria-labelledby="heading">
+        <div class="row review-title">
+          <h2 id="heading" tabindex="-1">Claim review</h2>
+          <button type="button" id="copy" disabled><svg aria-hidden="true"><use href="#copy-icon"/></svg><span>Copy review</span></button>
+        </div>
+        <div id="overview" hidden>
+          <div id="bar" aria-hidden="true"></div>
+          <div id="filters" role="group" aria-label="Filter claims by verdict"></div>
+        </div>
+        <div id="notes"></div>
+        <div id="results"></div>
+      </section>
+    </div>
+    <p class="sr" id="notice" role="status"></p>
+  </main>
+  <dialog id="guide" aria-labelledby="guide-title">
+    <h2 id="guide-title">How it works</h2>
+    <p>Paste the policy and answer, then choose <b>Check answer</b>. Select a verdict count to filter the review. Select it again to see all claims.</p>
+    <p><b>Supported</b> means the policy establishes the claim. A delivery estimate of 3–5 days supports “within five days.”</p>
+    <p><b>Contradicted</b> means the policy says the opposite. The same estimate rules out a seven-day delivery.</p>
+    <p><b>Unsupported</b> means the policy leaves the claim open. Four days is possible, but the estimate doesn’t guarantee it.</p>
+    <p>Select a quote to find it in the policy. Add required facts to check for omissions. All checks run locally in Python. Review any model matches and complex exceptions yourself.</p>
+    <form method="dialog"><button class="primary">Got it</button></form>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "delivery",
+    "policy": "Orders arrive in 4–6 days. Tracking is available online.",
+    "supported": "Your package will arrive within six days.",
+    "contradicted": "Delivery takes exactly 8 days.",
+    "unsupported": "Delivery takes 5 days."
+  },
+  {
+    "id": "price",
+    "policy": "Express delivery costs €9.50. Pickup costs €2.",
+    "supported": "Express delivery costs under €10.",
+    "contradicted": "Pickup costs €9.50.",
+    "unsupported": "Weekend delivery costs €9.50."
+  },
+  {
+    "id": "contact",
+    "policy": "Support is available by email on weekdays. We do not offer telephone support.",
+    "supported": "You can contact us via email on weekdays.",
+    "contradicted": "We offer telephone support.",
+    "unsupported": "You can contact us via email on Saturdays."
+  },
+  {
+    "id": "cancellations",
+    "policy": "Orders cannot be cancelled once dispatched.",
+    "supported": "Orders can't be cancelled once dispatched.",
+    "contradicted": "Orders can be cancelled once dispatched.",
+    "unsupported": "There is a cancellation fee."
+  },
+  {
+    "id": "refunds",
+    "policy": "We process refunds in 7 to 10 business days. We do not refund delivery fees.",
+    "supported": "Refunds are processed within ten working days.",
+    "contradicted": "Refunds are processed in less than 7 business days.",
+    "unsupported": "Refunds are processed in 7 days."
+  },
+  {
+    "id": "coverage",
+    "policy": "The warranty covers manufacturing defects. Accidental damage is excluded.",
+    "supported": "Manufacturing defects are covered by the warranty.",
+    "contradicted": "The warranty covers accidental damage.",
+    "unsupported": "The warranty lasts one year."
+  },
+  {
+    "id": "billing",
+    "policy": "Subscriptions renew automatically each month. There is no setup fee.",
+    "supported": "Your subscription renews automatically every month.",
+    "contradicted": "There is a setup fee.",
+    "unsupported": "A renewal reminder arrives by email."
+  },
+  {
+    "id": "pickup",
+    "policy": "A valid photo ID is required at pickup. Collection by a third party is not permitted.",
+    "supported": "You must show valid photo identification when collecting your order.",
+    "contradicted": "Collection by a third party is allowed.",
+    "unsupported": "You need to show the original payment card at pickup."
+  },
+  {
+    "id": "plan",
+    "policy": "Basic includes 5 GB of storage. Pro includes 30 GB of storage.",
+    "supported": "The Pro plan comes with 30 GB of storage.",
+    "contradicted": "Basic includes 30 GB of storage.",
+    "unsupported": "Pro includes priority phone support."
+  },
+  {
+    "id": "tracking",
+    "policy": "Your parcel can be tracked online. Tracking links do not expire.",
+    "supported": "You can monitor your package on the internet.",
+    "contradicted": "Tracking links expire.",
+    "unsupported": "Tracking includes the driver's exact location."
+  },
+  {
+    "id": "discount",
+    "policy": "The student discount is 15%. Discounts cannot be combined.",
+    "supported": "The student discount is at least 10%.",
+    "contradicted": "The student discount is 20%.",
+    "unsupported": "The discount applies to gift cards."
+  },
+  {
+    "id": "warranty-period",
+    "policy": "The repair guarantee lasts 8 weeks. Labor is included.",
+    "supported": "The repair guarantee lasts 56 days.",
+    "contradicted": "The repair guarantee lasts more than 60 days.",
+    "unsupported": "Repairs include a replacement device."
+  },
+  {
+    "id": "rewards",
+    "policy": "Members earn two points per dollar spent. Points expire after 12 months.",
+    "supported": "Members earn 2 points per dollar spent.",
+    "contradicted": "Members earn three points per dollar spent.",
+    "unsupported": "Points can be exchanged for cash."
+  },
+  {
+    "id": "replacement",
+    "policy": "We replace faulty products free of charge. Cosmetic scratches do not qualify.",
+    "supported": "There is no charge to replace a faulty product.",
+    "contradicted": "Cosmetic scratches qualify.",
+    "unsupported": "A replacement arrives the next day."
+  },
+  {
+    "id": "trial",
+    "policy": "The free trial lasts 14 days. A credit card is not required.",
+    "supported": "The free trial lasts two weeks.",
+    "contradicted": "A credit card is required.",
+    "unsupported": "A reminder is sent before the trial ends."
+  },
+  {
+    "id": "credit",
+    "policy": "Store credit is valid for 90 days. Store credit cannot be redeemed for cash.",
+    "supported": "Store credit is valid for ninety days.",
+    "contradicted": "Store credit is valid for 60 days.",
+    "unsupported": "Store credit can be transferred to a family member."
+  },
+  {
+    "id": "returns",
+    "policy": "You can return unopened goods within 21 days. Personalized items are not eligible for returns.",
+    "supported": "You may send back unopened goods within twenty-one days.",
+    "contradicted": "Personalized items are eligible for returns.",
+    "unsupported": "You can return opened goods within 21 days."
+  },
+  {
+    "id": "international",
+    "policy": "We ship to France and Spain. International shipping is not free.",
+    "supported": "We deliver to Spain and France.",
+    "contradicted": "International shipping is free.",
+    "unsupported": "We also ship to Germany."
+  },
+  {
+    "id": "appointment",
+    "policy": "You must give at least 24 hours of notice to reschedule. Same-day appointments are not available.",
+    "supported": "You must give at least one day of notice to reschedule.",
+    "contradicted": "Same-day appointments are available.",
+    "unsupported": "Rescheduling is free."
+  },
+  {
+    "id": "support-hours",
+    "policy": "The help desk is open Monday through Friday. It closes at 6 pm.",
+    "supported": "The help desk is open on weekdays.",
+    "contradicted": "The help desk closes at 7 pm.",
+    "unsupported": "The help desk opens at 8 am on weekdays."
+  }
+]
